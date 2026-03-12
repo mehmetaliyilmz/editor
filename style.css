@@ -1,0 +1,215 @@
+body {
+	font-family: "Segoe UI", sans-serif;
+	background: linear-gradient(135deg,#f4f0fb,#ffffff);
+	margin: 0;
+	text-align: center;
+}
+
+
+
+h2 {
+	color: #6b2fa8;
+	margin-top: 30px;
+}
+
+.subtitle {
+	color: #666;
+	margin-bottom: 20px;
+	font-size: 16px;
+}
+
+/* Promo Features Safe */
+
+
+.features {
+	max-width: 700px;
+	margin: 40px auto;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+}
+
+
+
+.feature-card {
+	background: white;
+	padding: 22px;
+	border-radius: 14px;
+	border: 1px solid rgba(0,0,0,0.06);
+	transition: all 0.2s ease;
+}
+
+
+
+	.feature-card:hover {
+		border-color: #7f3fbf;
+		box-shadow: 0 8px 24px rgba(127,63,191,0.15);
+	}
+
+
+
+.feature-title {
+	font-size: 17px;
+	font-weight: 600;
+	color: #1a1a1a;
+	margin-bottom: 6px;
+}
+
+
+
+.feature-desc {
+	font-size: 14px;
+	color: #666;
+	line-height: 1.5;
+}
+
+/* Acrylic Container */
+.container {
+	width: 520px;
+	margin: auto;
+	margin-top: 20px;
+	padding: 20px;
+	border-radius: 12px;
+	background: rgba(255,255,255,0.7);
+	backdrop-filter: blur(20px);
+	box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+
+
+/* Drop zone */
+
+#dropZone {
+	border: 2px dashed #7f3fbf;
+	padding: 20px;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: 0.2s;
+}
+
+
+
+	#dropZone:hover {
+		background: rgba(127,63,191,0.08);
+	}
+
+
+
+/* Fluent Button */
+
+.btn {
+	width: 100%;
+	padding: 12px;
+	margin-top: 10px;
+	border: none;
+	border-radius: 6px;
+	background: #7f3fbf;
+	color: white;
+	font-weight: 600;
+	cursor: pointer;
+	transition: 0.2s;
+	display: flex;
+	justify-content: center;
+	text-decoration: none;
+}
+
+
+
+	.btn:hover {
+		background: #6b2fa8;
+		transform: translateY(-1px);
+		box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+	}
+
+
+
+/* Error */
+
+#errorBox {
+	display: none;
+	background: #f8edff;
+	padding: 10px;
+	border-radius: 6px;
+	margin-top: 10px;
+	color: #6b2fa8;
+}
+
+
+
+/* Preview */
+
+.previewBox {
+	margin-top: 12px;
+	border-radius: 10px;
+	background: white;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+	transition: 0.2s;
+	overflow: hidden;
+}
+
+
+	.previewBox:hover {
+		box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+	}
+
+
+
+/* Header */
+
+.previewHeader {
+	padding: 10px;
+	display: flex;
+	justify-content: space-between;
+	background: rgba(243,232,251,0.7);
+	backdrop-filter: blur(10px);
+}
+
+
+
+/* Action buttons */
+
+.actions {
+	display: flex;
+	gap: 5px;
+}
+
+
+
+.iconBtn {
+	width: 30px;
+	height: 30px;
+	border: none;
+	border-radius: 6px;
+	background: transparent;
+	cursor: pointer;
+	transition: 0.15s;
+}
+
+
+
+	.iconBtn:hover {
+		background: #7f3fbf;
+		color: white;
+	}
+
+
+
+.delete:hover {
+	background: #d13438;
+	color: white;
+}
+
+
+
+/* Canvas */
+
+canvas {
+	width: 100%;
+	display: block;
+}
+
+
+
+#fileInput {
+	display: none;
+}
